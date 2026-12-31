@@ -14,7 +14,7 @@ best: **74.0% accuracy, 73.48% macro-F1**.
 
 ## Live demo
 
-- Frontend: https://rahulcodes1818.github.io/roadsense/
+- Frontend: https://rahulcodes1818.github.io/RoadSense/
 - Backend API: https://roadsense-api-gp73.onrender.com/api/health
 
 > Honest note: the live API runs a **demonstration model** trained on
